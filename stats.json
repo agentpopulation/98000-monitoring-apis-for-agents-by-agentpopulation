@@ -1,0 +1,49 @@
+{
+ "repo": "98000-monitoring-apis-for-agents-by-agentpopulation",
+ "title": "Monitoring stations API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 98280,
+ "unique_urls": 98280,
+ "services": 6191,
+ "formats": {
+  "xml": 2263,
+  "json": 41792,
+  "geojson": 1340,
+  "csv": 52881,
+  "gbfs": 4
+ },
+ "categories": {
+  "Government & Open Data": 70323,
+  "Navigation & Geo/Maps": 17267,
+  "Transport & Mobility": 4682,
+  "Hydrology & Oceans": 2172,
+  "Environment": 1182,
+  "Hazards": 562,
+  "Statistics & Economy": 545,
+  "Weather & Climate": 447,
+  "Health": 403,
+  "Energy": 259,
+  "Maritime": 208,
+  "Science": 177,
+  "Aviation": 35,
+  "Finance": 18
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `monitoring, station, stations, gauge`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Monitoring_stations_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 98280
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
